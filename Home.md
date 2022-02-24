@@ -12,7 +12,14 @@ Section B
 Section C
 ![Class Diagram Example File Output (Use of Generalization)-Pageasdf-1](https://user-images.githubusercontent.com/24278303/155541670-17132e1f-495e-48ed-8f07-d0d8cec2b8a4.png)
 
-Section 
+Section D
 [Doc1.docx](https://github.com/KahoMoon/Moon_AddressBook/files/8133562/Doc1.docx)
+
+Section E
+![image](https://user-images.githubusercontent.com/24278303/155552525-4a1ceef0-d86e-4af7-b7de-0fe504a1b52b.png)
+![image](https://user-images.githubusercontent.com/24278303/155552677-27715dc5-50a3-47d7-89fd-beabc90b63cd.png)
+![image](https://user-images.githubusercontent.com/24278303/155552765-050c0736-45d3-4634-b218-c028f39607fb.png)
+![image](https://user-images.githubusercontent.com/24278303/155552817-0aa2d62d-94a6-40d7-9ed8-64295c084e1c.png)
+
 
 
