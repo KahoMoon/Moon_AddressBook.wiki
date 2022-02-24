@@ -1,5 +1,11 @@
 Section A
-1. State of System: The program is perfectly functional. There are undesirable imperfections when outputting information to the user (in the Menu class), but the application is fundamentally functional.
+1. State of System: The program is mostly functional. There are undesirable imperfections when outputting information to the user (in the Menu class), the option to remove an entry is not working (you go through the process, but the function fails to actually remove the entry from the AddressBook), and verification of user input is buggy.
+![image](https://user-images.githubusercontent.com/24278303/155553582-27f331b6-3bf3-4a73-a904-a985fa867ea9.png)
+![image](https://user-images.githubusercontent.com/24278303/155553625-d1698c3b-70d0-46be-9723-f223e6bff25a.png)
+![image](https://user-images.githubusercontent.com/24278303/155553654-e888c722-c681-4e05-b7b1-ee1fc52a058e.png)
+![image](https://user-images.githubusercontent.com/24278303/155554330-dc81c013-7058-4082-b9f0-7c3ed7c7c805.png)
+
+
 2. List of Classes:
  - AddressBookApplication: provides the interface/functions for the user to access/modify AddressBook
  - AddressBook: holds the individuals AddressEntries and provides the ability to add/remove/search. The collection of AddresEntries are stored used ArrayList. Add/remove/search operations are done in linear time.
