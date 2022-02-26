@@ -1,16 +1,11 @@
 Section A
-1. State of System: The program is completely functional. A menu is prompted on startup with 6 options: loading addresses from a file, adding a single entry, removing a single entry, searching all entries, listing all existing entries, and quitting the program. When loading addresses from a file, you are prompted for the path to the file and shown the entries that are added. When adding an entry, you are prompted for: first/last name, street, city, state, phone number, email, and zip code. When removing an entry, you are prompted for an index, and the entry of the index is removed. Users can find the index of their entry using the search functionality, which displays all entries in the system relating to their search query as well as their corresponding indexes. When listing all the entries, the first/last name, street, city, state, phone number, email, and zip code of each entry is displayed.
-![image](https://user-images.githubusercontent.com/24278303/155553582-27f331b6-3bf3-4a73-a904-a985fa867ea9.png)
-![image](https://user-images.githubusercontent.com/24278303/155553625-d1698c3b-70d0-46be-9723-f223e6bff25a.png)
-![image](https://user-images.githubusercontent.com/24278303/155553654-e888c722-c681-4e05-b7b1-ee1fc52a058e.png)
-![image](https://user-images.githubusercontent.com/24278303/155554330-dc81c013-7058-4082-b9f0-7c3ed7c7c805.png)
-
+1. State of System: The program is completely functional. A menu is prompted on startup with 6 options: loading addresses from a file, adding a single entry, removing a single entry, searching all entries, listing all existing entries, and quitting the program. When loading addresses from a file, you are prompted for the path to the file and shown the entries that are added. When adding an entry, you are prompted for: first/last name, street, city, state, phone number, email, and zip code. When removing an entry, you are prompted for an index, and the entry of the index is removed. Users can find the index of their entry using the search functionality, which displays all entries in the system relating to their search query as well as their corresponding indexes. When listing all the entries, the first/last name, street, city, state, phone number, email, and zip code of each entry is displayed. Whenever any user input is collected, it is verified to ensure it is valid (ex. integers only for zip, letters only for name, all characters for email).
 
 2. List of Classes:
  - AddressBookApplication: provides the interface/functions for the user to access/modify AddressBook
- - AddressBook: holds the individuals AddressEntries and provides the ability to add/remove/search. The collection of AddresEntries are stored used ArrayList. Add/remove/search operations are done in linear time.
- - AddressEntry: holds the information pertaining to a single entry (individual) in the AddressBook
- - Menu: provides the functions for prompting/receiving user inputs for AddressEntry
+ - AddressBook: holds the individual's AddressEntries and provides the ability to add/remove/search/list. The collection of AddresEntries are stored used ArrayList. Add/remove/search operations are done in linear time.
+ - AddressEntry: holds the information pertaining to a single entry (individual) in the AddressBook (first/last name, street, city, state, phone number, email, zip code)
+ - Menu: provides the functions for prompting/receiving user inputs needed for AddressEntry
 
 Section B
 1. [JavaDoc](https://kahomoon.github.io/Moon_AddressBook/)
