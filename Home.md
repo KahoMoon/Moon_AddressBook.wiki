@@ -6,6 +6,10 @@ Section A
  - AddressBook: holds the individual's AddressEntries and provides the ability to add/remove/search/list. The collection of AddresEntries are stored used ArrayList. Add/remove/search operations are done in linear time.
  - AddressEntry: holds the information pertaining to a single entry (individual) in the AddressBook (first/last name, street, city, state, phone number, email, zip code)
  - Menu: provides the functions for prompting/receiving user inputs needed for AddressEntry
+ - AddressBookApplicationTest: tests the AddressBookApplication class
+ - AddressBookTest: tests the AddressBook class
+ - AddressEntryTest: tests the AddressEntry class
+ - MenuTest: tests the Menu class
 
 Section B
 1. [JavaDoc](https://kahomoon.github.io/Moon_AddressBook/)
