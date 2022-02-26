@@ -16,7 +16,9 @@ Section B
 1. [JavaDoc](https://kahomoon.github.io/Moon_AddressBook/)
 
 Section C
-![Class Diagram Example File Output (Use of Generalization)-Pageasdf-1](https://user-images.githubusercontent.com/24278303/155541670-17132e1f-495e-48ed-8f07-d0d8cec2b8a4.png)
+
+![sadfasdf drawio](https://user-images.githubusercontent.com/24278303/155830261-98d2b9e2-a83b-4684-9652-8364d3452fa9.png)
+
 
 Section D
 [Doc1.docx](https://github.com/KahoMoon/Moon_AddressBook/files/8133562/Doc1.docx)
